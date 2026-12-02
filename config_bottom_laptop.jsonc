@@ -73,7 +73,7 @@
     },
 
     "custom/kbd_backlight": {
-        "exec": "/home/francois/.config/waybar/scripts/waybar_keyboard_light.sh",
+        "exec": "$HOME/.config/waybar/scripts/waybar_keyboard_light.sh",
         "format": "   {}",
         "interval": 1,
         "tooltip": true,

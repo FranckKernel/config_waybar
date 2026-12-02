@@ -124,13 +124,13 @@
     },
 
     "custom/mpd_volume": {
-        "exec": "/home/francois/.config/polybar/tmux/volume.sh",
+        "exec": "$HOME/.config/polybar/tmux/volume.sh",
         "interval": 1,
         "format": "<span foreground='#f57dad'> MPC  : </span> {}",
         "tooltip": false,
     },
     "custom/keybinds": {
         "format": "Keybinds",
-        "on-click": "kitty -e python3 /home/francois/.config/hypr/keybinds_searcher.py",
+        "on-click": "kitty -e python3 $HOME/.config/hypr/keybinds_searcher.py",
     },
 }

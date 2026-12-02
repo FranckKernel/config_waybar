@@ -1,6 +1,6 @@
-[2024-10-30 16:35:41.855] [info] Using configuration file /home/francois/.config/waybar/config.jsonc
+[2024-10-30 16:35:41.855] [info] Using configuration file $HOME/.config/waybar/config.jsonc
 [2024-10-30 16:35:41.855] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-10-30 16:35:41.855] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-10-30 16:35:41.855] [info] Using CSS file $HOME/.config/waybar/style.css
 
 (waybar:1436371): Gtk-WARNING **: 16:35:41.855: Theme parsing error: style.css:21:19: Not using units is deprecated. Assuming 'px'.
 
@@ -13,16 +13,16 @@
 
 ** (waybar:1436371): WARNING **: 16:35:41.880: Status Notifier Item with bus name ':1.5139' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
 Gdk-Message: 16:39:09.611: Error reading events from display: Broken pipe
-[2024-11-02 16:19:12.152] [info] Using configuration file /home/francois/.config/waybar/config_bottom.jsonc
+[2024-11-02 16:19:12.152] [info] Using configuration file $HOME/.config/waybar/config_bottom.jsonc
 [2024-11-02 16:19:12.153] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-11-02 16:19:12.153] [info] Using configuration file /home/francois/.config/waybar/config.jsonc
-[2024-11-02 16:19:12.153] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-11-02 16:19:12.153] [info] Using configuration file $HOME/.config/waybar/config.jsonc
+[2024-11-02 16:19:12.153] [info] Using CSS file $HOME/.config/waybar/style.css
 
 (waybar:47302): Gtk-WARNING **: 16:19:12.153: Theme parsing error: style.css:21:19: Not using units is deprecated. Assuming 'px'.
 
 (waybar:47302): Gtk-WARNING **: 16:19:12.153: Theme parsing error: style.css:22:20: Not using units is deprecated. Assuming 'px'.
 [2024-11-02 16:19:12.153] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-11-02 16:19:12.153] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-11-02 16:19:12.153] [info] Using CSS file $HOME/.config/waybar/style.css
 
 (waybar:47301): Gtk-WARNING **: 16:19:12.154: Theme parsing error: style.css:21:19: Not using units is deprecated. Assuming 'px'.
 
@@ -36,12 +36,12 @@ Gdk-Message: 16:39:09.611: Error reading events from display: Broken pipe
 [2024-11-02 16:19:12.192] [info] Bar configured (width: 1920, height: 29) for output: HDMI-A-1
 
 ** (waybar:47301): WARNING **: 16:19:12.193: Status Notifier Item with bus name ':1.15' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
-[2024-11-02 16:19:21.261] [info] Using configuration file /home/francois/.config/waybar/config_bottom.jsonc
-[2024-11-02 16:19:21.261] [info] Using configuration file /home/francois/.config/waybar/config.jsonc
+[2024-11-02 16:19:21.261] [info] Using configuration file $HOME/.config/waybar/config_bottom.jsonc
+[2024-11-02 16:19:21.261] [info] Using configuration file $HOME/.config/waybar/config.jsonc
 [2024-11-02 16:19:21.262] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-11-02 16:19:21.262] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-11-02 16:19:21.262] [info] Using CSS file $HOME/.config/waybar/style.css
 [2024-11-02 16:19:21.262] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-11-02 16:19:21.262] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-11-02 16:19:21.262] [info] Using CSS file $HOME/.config/waybar/style.css
 
 (waybar:47514): Gtk-WARNING **: 16:19:21.262: Theme parsing error: style.css:21:19: Not using units is deprecated. Assuming 'px'.
 
@@ -69,13 +69,13 @@ Gdk-Message: 16:39:09.611: Error reading events from display: Broken pipe
 [2024-11-02 16:20:24.644] [info] Bar configured (width: 1920, height: 23) for output: HDMI-A-1
 Terminated
 ./waybar_toggle.sh: line 4: 47301 Killed                  waybar
-./waybar_toggle.sh: line 4: 47302 Killed                  waybar -c "/home/francois/.config/waybar/config_bottom.jsonc"
-[2024-11-02 17:32:03.590] [info] Using configuration file /home/francois/.config/waybar/config.jsonc
-[2024-11-02 17:32:03.590] [info] Using configuration file /home/francois/.config/waybar/config_bottom.jsonc
+./waybar_toggle.sh: line 4: 47302 Killed                  waybar -c "$HOME/.config/waybar/config_bottom.jsonc"
+[2024-11-02 17:32:03.590] [info] Using configuration file $HOME/.config/waybar/config.jsonc
+[2024-11-02 17:32:03.590] [info] Using configuration file $HOME/.config/waybar/config_bottom.jsonc
 [2024-11-02 17:32:03.590] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-11-02 17:32:03.590] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-11-02 17:32:03.590] [info] Using CSS file $HOME/.config/waybar/style.css
 [2024-11-02 17:32:03.590] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
-[2024-11-02 17:32:03.590] [info] Using CSS file /home/francois/.config/waybar/style.css
+[2024-11-02 17:32:03.590] [info] Using CSS file $HOME/.config/waybar/style.css
 
 (waybar:7176): Gtk-WARNING **: 17:32:03.590: Theme parsing error: style.css:21:19: Not using units is deprecated. Assuming 'px'.
 
