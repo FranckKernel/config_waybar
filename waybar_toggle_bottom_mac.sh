@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Base config path
-BASE_PATH="$HOME/.config/waybar/tree_state"
+BASE_PATH="$HOME/.config/waybar/tree_state_mac"
 
 # File to store global toggle state
 STATE_FILE="/tmp/waybar_global.state"
