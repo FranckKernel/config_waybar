@@ -63,6 +63,7 @@ if [[ "$next_state" == "on" ]]; then
 
 		config="$BASE_PATH/$net_type/$orient/$mon.jsonc"
 		if [[ -f "$config" ]]; then
+			echo "$config"
 			waybar -c "$config" &
 			# notify-send "$config"
 		else
